@@ -166,7 +166,7 @@ Always answer politely, concisely, and warmly. Help the guest select the right t
     if (aiClient) {
       try {
         const response = await aiClient.models.generateContent({
-          model: 'gemini-3.8-flash',
+          model: 'gemini-4-hydrogen',
           contents: message,
           config: {
             systemInstruction: dynamicKnowledge,
